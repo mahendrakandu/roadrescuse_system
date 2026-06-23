@@ -1,0 +1,10 @@
+# PHP config files
+config/db.php
+setup.php
+.env
+
+# XAMPP and server files
+*.log
+Thumbs.db
+.DS_Store
+push_to_git.bat
